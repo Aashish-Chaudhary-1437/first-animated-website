@@ -197,6 +197,10 @@ h3,h4,p{
     transform: translateY(0);
 }
 
+.container:hover .left-sub-container h2{
+    color: #000;
+}
+
 .left-sub-container{
     height: 100%;
     width: 40%;
@@ -310,3 +314,132 @@ h3,h4,p{
         transform: scale(1);
     }
 }  */
+
+
+.marqueue-container{
+    height: 30vh;
+    width: 100%;
+
+    margin-top: 0.5rem;
+
+    display: flex;
+    overflow: hidden;
+}
+
+.marqueue-track{
+    height: 100%;
+    width: 100%;
+
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    animation: marquee 10s linear infinite;
+
+
+    /* background-color: aqua; */
+}
+
+@keyframes marquee {
+    0%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+.marqueue-track img{
+    height: 90%;
+    width: auto;
+
+    object-fit: cover;
+}
+
+footer{
+    height: 100vh;
+    width: 100%;
+    background-color: whitesmoke;
+    /* padding: 2rem 2rem; */
+
+    overflow: hidden;
+}
+
+.footer-top{
+    height: 65%;
+    width: 100%;
+    background-color: rgba(30, 36, 61, 0.5);
+
+    display: flex;
+    justify-content: end;
+
+    padding: 2rem 0;
+     gap: 2rem;
+}
+
+.footer-top-div{
+    height: 100%;
+    width: 35%;
+
+}
+
+.footer-img-div{
+    height: 65%;
+    width: 100%;
+
+    overflow: hidden;
+}
+.footer-img-div img{
+    height: 100%;
+    width: 100%;
+
+    object-fit: cover;
+    filter: saturate(0);
+
+    transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) ;
+}
+
+.footer-img-div:hover img{
+    scale: 1.2;
+    filter: saturate(100%);
+}
+
+.footer-description{
+    height: 35%;
+    width: 100%;
+    display: flex;
+
+    /* flex-direction: column; */
+    align-items: end;
+}
+
+.footer-description p{
+    font-size: 1.3rem;
+    width: 32ch;
+
+    text-wrap: balance;
+}
+
+.footer-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.footer-bottom h2{
+    font-size: 19.5rem;
+    background-color: rgba(30, 36, 61, 0.5);
+    transition: color 0.5s  cubic-bezier(0.165, 0.84, 0.44, 1) ;
+
+    cursor: pointer;
+}
+
+.footer-bottom h2:hover{
+    color:rgba(218, 21, 21, 0.804) ;
+}
+
+
+
