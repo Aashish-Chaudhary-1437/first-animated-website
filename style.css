@@ -199,7 +199,7 @@ h3,h4,p{
 
 .left-sub-container{
     height: 100%;
-    width: 50%;
+    width: 40%;
     display: flex;
     justify-content: start;
     align-items: center;
@@ -217,7 +217,7 @@ h3,h4,p{
 
 .right-sub-container{
     height: 100%;
-    width: 50%;
+    width: 60%;
     display: flex;
     justify-content: center;
     align-items: center;
